@@ -1,0 +1,22 @@
+{
+  "name": "@easy-payment/base",
+  "version": "0.0.1",
+  "description": "structural interface for easy-payment adaptors",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "exit 0"
+  },
+  "keywords": [
+    "easy-payment",
+    "payment",
+    "gateway"
+  ],
+  "author": "KerpakTech",
+  "license": "MIT",
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KerpakTech/easy-payment-base"
+  }
+}
